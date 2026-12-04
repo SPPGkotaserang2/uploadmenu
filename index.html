@@ -276,12 +276,12 @@
             </div>
 
             <button class="btn btn-success" id="btnUploadMain" onclick="uploadFileToGitHub()">
-                <i class="fa-solid fa-cloud-arrow-up"></i> UPLOAD FOTO MENU & DETEKSI OTOMATIS JSON
+                <i class="fa-solid fa-cloud-arrow-up"></i> UPLOAD FOTO MENU
             </button>
             <div id="statusFile" class="status"></div>
             <div id="statusAI" class="status"></div>
             <div id="aiJsonPreviewBox" class="ai-preview-box hidden">
-                <strong><i class="fa-solid fa-robot"></i> Hasil Deteksi Otomatis (Masuk ke JSON Tanpa API Key):</strong>
+                <strong><i class="fa-solid fa-robot"></i> Hasil Deskripsi Menu:</strong>
                 <pre id="aiJsonPreviewText"></pre>
             </div>
             <!-- Status Indikator WhatsApp Langsung di Web -->
@@ -647,7 +647,7 @@
         const previewText = document.getElementById('aiJsonPreviewText');
 
         statusAI.style.color = '#4f46e5';
-        statusAI.innerHTML = '<i class="fa-solid fa-gear fa-spin"></i> Mendeteksi deskripsi menu otomatis ke format JSON (tanpa API Key)...';
+        statusAI.innerHTML = '<i class="fa-solid fa-gear fa-spin"></i> Mendeteksi deskripsi menu otomatis';
 
         // Kamus bahan/menu umum MBG untuk pencocokan otomatis dari nama file
         const kamusMenu = [
