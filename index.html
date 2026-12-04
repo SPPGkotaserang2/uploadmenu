@@ -276,12 +276,12 @@
             </div>
 
             <button class="btn btn-success" id="btnUploadMain" onclick="uploadFileToGitHub()">
-                <i class="fa-solid fa-cloud-arrow-up"></i> UPLOAD FOTO MENU & DETEKSI AI
+                <i class="fa-solid fa-cloud-arrow-up"></i> UPLOAD FOTO MENU
             </button>
             <div id="statusFile" class="status"></div>
             <div id="statusAI" class="status"></div>
             <div id="aiJsonPreviewBox" class="ai-preview-box hidden">
-                <strong><i class="fa-solid fa-robot"></i> Hasil Deteksi AI (Otomatis Disimpan ke JSON):</strong>
+                <strong><i class="fa-solid fa-robot"></i> Hasil Deskripsi Menu:</strong>
                 <pre id="aiJsonPreviewText"></pre>
             </div>
             <!-- Status Indikator WhatsApp Langsung di Web -->
@@ -652,7 +652,7 @@
 
         if (!GEMINI_API_KEY || GEMINI_API_KEY === 'MASUKKAN_GEMINI_API_KEY_ANDA_DISINI') {
             statusAI.style.color = '#f59e0b';
-            statusAI.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> API Key Gemini belum diisi, deteksi AI dilewati.';
+            statusAI.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> API Key Gemini belum diisi, deteksi dilewati.';
             return null;
         }
 
@@ -726,7 +726,7 @@ Kembalikan HANYA JSON valid (tanpa markdown \`\`\`json) dengan struktur persis s
             const parsedJson = JSON.parse(rawText);
 
             statusAI.style.color = '#10b981';
-            statusAI.innerHTML = '<i class="fa-solid fa-circle-check"></i> AI berhasil mendeteksi keterangan menu & gizi!';
+            statusAI.innerHTML = '<i class="fa-solid fa-circle-check"></i> berhasil mendeteksi keterangan menu & gizi!';
             previewBox.classList.remove('hidden');
             previewText.textContent = JSON.stringify(parsedJson, null, 4);
 
